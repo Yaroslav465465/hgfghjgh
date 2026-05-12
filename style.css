@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Inter, sans-serif;
+}
+
+body {
+    line-height: 1.5;
+    color: #333;
+    background-color: #C8DBB6;
+    overflow-x: hidden;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+main {
+    width: 1280px;
+    margin: auto;
+}
+
+.catalog {
+    padding-top: 64px;
+    margin-bottom: 32px;
+}
+
+nav {
+    margin-bottom: 48px;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 16px;
+}
+
+.filter {
+    width: 200px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.filter-icon {
+    background-color: #3B8343;
+    padding: 10px;
+    font-size: 24px;
+    border-radius: 16px 0 0 16px;
+}
+
+.filter-icon span {
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.filter-text {
+    flex: 1 0 auto;
+    font-weight: bold;
+    color: white;
+    background-color: #8FCF65;
+    padding: 16px 10px;
+    border-radius: 0 16px 16px 0;
+}
+
+.list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+}
+
+.card {
+    width: 300px;
+    background-color: #F3FFEE;
+    border-radius: 24px;
+    border: 2px solid #333;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.order form {
+    width: 600px;
+    margin: 0 auto;
+    border-radius: 24px;
+    border: 2px solid #333;
+    background-color: #F3FFEE;
+    padding: 60px 50px;
+}
+
+.field {
+    margin-bottom: 20px;
+}
+
+.input {
+    width: 500px;
+    border-radius: 8px;
+    padding: 12px;
+    border: none;
+    background-color: #8FCF65;
+    color: white;
+    font-size: 18px;
+}
+
+.input::placeholder {
+    color: white;
+}
+
+.submit-btn {
+    display: block;
+    width: 240px;
+    margin: 0 auto;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background-color: #3B8343;
+    color: white;
+    transition: 0.2s;
+}
+.submit-btn:hover {
+    background-color: #8FCF65;
+}
+.filter:hover .popular {
+    transform: scale(1.3);
+}
+.filter:hover .high {
+    transform: translateY(-10px);
+}
+.filter:hover .early {
+    transform: translateX(8px);
+}
+.filter:hover .light {
+    transform: rotate(180deg);
+}
+.filter:hover .rare {
+    transform: rotate(-45deg);
+}
+
+.input:focus {
+    outline: none;
+    background-color: #3B8343;
+    box-shadow: 0 0 0 3px rgba(59, 131, 67, 0.3);
+    transform: scale(1.02);
+    transition: all 0.2s ease;
+}
+
+.checkbox-field {
+    margin-bottom: 30px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    width: fit-content;
+}
+.checkbox {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 22px;
+    height: 22px;
+    background-color: #8FCF65;
+    border-radius: 6px;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.2s ease;
+}
+.checkbox:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(59, 131, 67, 0.3);
+    transform: scale(1.05);
+}
+
+.checkbox:checked {
+    background-color: #3B8343;
+}
+
+.checkbox:checked::after {
+    content: "✓";
+    position: absolute;
+    color: white;
+    font-size: 16px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.checkbox-label:hover .checkbox {
+    background-color: #3B8343;
+    transform: scale(1.05);
+}
+
+.checkbox-label:hover {
+    color: #3B8343;
+}
+
+@media (max-width: 700px) {
+    .order form {
+        width: 90%;
+        padding: 40px 30px;
+    }
+    
+    .input {
+        width: 100%;
+    }
+}
